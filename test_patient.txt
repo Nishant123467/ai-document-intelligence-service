@@ -1,0 +1,2 @@
+The patient has migraine and hypertension.
+The patient's blood pressure is 145/90.
