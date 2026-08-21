@@ -9,6 +9,7 @@ from app.services.health_service import HealthService
 
 from app.api.documents import router as document_router
 from app.api.search import router as search_router
+from app.api.agent import router as agent_router
 
 from app.core.logging_config import setup_logging
 from app.core.exceptions import (
@@ -157,6 +158,7 @@ async def global_exception_handler(
 
 app.include_router(document_router)
 app.include_router(search_router)
+app.include_router(agent_router)
 
 
 # =========================================================
